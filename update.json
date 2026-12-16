@@ -1,15 +1,15 @@
 {
-  "version": "0.2.17",
+  "version": "0.3.0",
   "notes": "See GitHub Releases for update details.",
-  "pub_date": "2026-07-21T04:47:50Z",
+  "pub_date": "2026-12-16T22:40:48Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZ0tHN2hVODNZcXI4dnAzMitxaDI1Rm1QM3ZNTld3Kzg2MzNXT2trTlk5S3dHQTJaL0NIdUdEOXhnUnY5bHZvejFVU2h2YU5OWDdkL1dGU0Q3NmZ5TVNXaklTYVpvbkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NjA5MjYyCWZpbGU6bWx4LWh1Yi5hcHAudGFyLmd6Cld6c0VsNkltRDNsakU5aXcrdDJBTmZFY254K3VyTGVxS0VPM281R0tuS2psS0c3T3NkK1M1RkhRSExucXU0Ti93TzVBTTRaazFUWU4xOWdodmhoMkFnPT0K",
-      "url": "https://github.com/Gorita/mlx-hub-release/releases/download/v0.2.17/mlx-hub_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZ0tHN2hVODNZcXBuaFM1U0lKNERzNTBQaGoydnhFbU8xbDVRRDVkMzNsdXZON2hFWTFUeWdLNHptSFBZTTdIeExIWEtsZjRyb2F6SGRQUTdJWi9veWtwM3J2QWZqRFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYwODQzCWZpbGU6bWx4LWh1Yi5hcHAudGFyLmd6Cll0TlkrcndPVERhQVRZT2tUVWdyRk1oWlFhTlBwcVo1SFVYK3l6ZmJZa1ovNUg0dk9md1VsYVp4TGR0MmlWZ1l4UGZ6Mm1adW01K2pBU1ZPQjFCc0RRPT0K",
+      "url": "https://github.com/Gorita/mlx-hub-release/releases/download/v0.3.0/mlx-hub_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZ0tHN2hVODNZcXI4dnAzMitxaDI1Rm1QM3ZNTld3Kzg2MzNXT2trTlk5S3dHQTJaL0NIdUdEOXhnUnY5bHZvejFVU2h2YU5OWDdkL1dGU0Q3NmZ5TVNXaklTYVpvbkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg0NjA5MjYyCWZpbGU6bWx4LWh1Yi5hcHAudGFyLmd6Cld6c0VsNkltRDNsakU5aXcrdDJBTmZFY254K3VyTGVxS0VPM281R0tuS2psS0c3T3NkK1M1RkhRSExucXU0Ti93TzVBTTRaazFUWU4xOWdodmhoMkFnPT0K",
-      "url": "https://github.com/Gorita/mlx-hub-release/releases/download/v0.2.17/mlx-hub_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZ0tHN2hVODNZcXBuaFM1U0lKNERzNTBQaGoydnhFbU8xbDVRRDVkMzNsdXZON2hFWTFUeWdLNHptSFBZTTdIeExIWEtsZjRyb2F6SGRQUTdJWi9veWtwM3J2QWZqRFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDYwODQzCWZpbGU6bWx4LWh1Yi5hcHAudGFyLmd6Cll0TlkrcndPVERhQVRZT2tUVWdyRk1oWlFhTlBwcVo1SFVYK3l6ZmJZa1ovNUg0dk9md1VsYVp4TGR0MmlWZ1l4UGZ6Mm1adW01K2pBU1ZPQjFCc0RRPT0K",
+      "url": "https://github.com/Gorita/mlx-hub-release/releases/download/v0.3.0/mlx-hub_aarch64.app.tar.gz"
     }
   }
 }
