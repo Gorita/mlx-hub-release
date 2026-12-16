@@ -31,6 +31,7 @@ curl -sSL https://raw.githubusercontent.com/Gorita/mlx-hub-release/main/setup.sh
 - **내 Mac 사양에 맞는 스마트 추천:** 내 Mac의 RAM 용량을 실시간으로 분석하여 끊김 없이 돌아가는 최적의 모델을 추천해 드립니다.
 - **Apple Silicon 완벽 최적화:** `mxfp8`, `OptiQ-4bit` 등 Mac 하드웨어(NPU) 가속을 100% 활용하는 최신 포맷을 기본 지원합니다.
 - **SAM 3.1 객체 분할 & 누끼 추출:** Meta의 최신 SAM 3.1 및 `mlx-vlm` 엔진 기반으로 자연어 텍스트 및 마우스 클릭 좌표 지정 객체 분할, 컬러 오버레이 마스킹, 투명 PNG 누끼 다운로드를 지원합니다.
+- **Ollama 호환 임베딩 서버 (BGE-M3):** `mlx-embeddings` 기반으로 `bge-m3` 임베딩(`POST /api/embed`, CLS 풀링 + L2 정규화)을 포트 `11434`에 제공하며, GUI 없이 단독 상주 및 유휴 시 자동 메모리 해제를 지원합니다.
 - **백그라운드 트레이 지원:** 메뉴바 아이콘을 통해 방해받지 않고 언제든 AI 서버 상태를 모니터링하고 제어할 수 있습니다.
 
 ---
@@ -122,6 +123,12 @@ MLX Hub는 백그라운드 IPC 통신용 소켓을 제공하여 JSON-RPC 기반�
       "port": 8765
   })
   ```
+
+### 3. Ollama 호환 임베딩 서버 (포트 11434)
+GUI 창 없이 단독 CLI/launchd(`scripts/embed_ctl.sh`)로 상주하며, 첫 요청 시 모델을 로드하고 유휴 시(기본 300초) 메모리에서 자동 해제합니다.
+- `GET /api/version`, `GET /api/tags` (`bge-m3:latest`)
+- `POST /api/embed` (단일 문자열 및 문자열 배열 입력, 1024차원 L2 정규화 벡터 반환)
+- `POST /api/unload` (즉시 메모리 해제)
 
 
 ---
